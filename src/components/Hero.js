@@ -17,6 +17,7 @@ export default function Hero() {
       <div className="wrap">
         <div>
           <h1>{t("h1")}</h1>
+          <h2 className="hh">{t("hh")}</h2>
           <p className="sub">{t("sub")}</p>
           <div className="cta">
             <a className="btn or" href={`tel:${site.phoneTel}`}>
